@@ -68,7 +68,7 @@ Fundé [TyT Software & Solutions](https://www.tytsoftware.com), donde aplico lo 
 ## Logros
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tomasSStropper&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=6" alt="Logros en GitHub">
+  <img src="./assets/logros.svg" alt="Logros en GitHub: commits, pull requests, repositorios, lenguajes y años en la plataforma" width="100%">
 </p>
 
 ## Estadísticas
