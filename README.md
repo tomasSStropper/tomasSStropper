@@ -65,6 +65,12 @@ Fundé [TyT Software & Solutions](https://www.tytsoftware.com), donde aplico lo 
 | **Catálogo inmobiliario** | Catálogo de propiedades autoadministrable, con panel para publicar, editar y retirar anuncios. | Panel de administración, base de datos |
 | **Plataforma de tours** | Catálogo de tours con reservas directas, sin intermediarios. | Reservas, desarrollo web |
 
+## Logros
+
+<p align="center">
+  <img src="./assets/logros.svg" alt="Logros en GitHub: commits, pull requests, repositorios, lenguajes y años en la plataforma" width="100%">
+</p>
+
 ## Estadísticas
 
 <p align="center">
